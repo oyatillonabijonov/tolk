@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System><FileVersion>7.0</FileVersion></System>
+  <Options><WelcomeFile>welcome.htm</WelcomeFile><FollowKeyboardVersion/></Options>
+  <Info><Name>Tolk</Name><Description>Lotin tugmalarida ruscha yozish</Description></Info>
+  <Files>
+    <File><Name>latru.kmx</Name></File>
+    <File><Name>latru.js</Name></File>
+    <File><Name>welcome.htm</Name></File>
+    <File><Name>fonts.css</Name></File>
+    <File><Name>google-sans-latin.woff2</Name></File>
+    <File><Name>google-sans-cyrillic.woff2</Name></File>
+    <File><Name>google-sans-OFL.txt</Name></File>
+  </Files>
+  <Keyboards><Keyboard><ID>latru</ID><Languages><Language ID="ru">Russian</Language></Languages></Keyboard></Keyboards>
+</Package>

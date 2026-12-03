@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c10">
+  <meta name="description" content="Lotin tugmalarida ruscha yozing. Tolk’ni saytda sinang va Windows, Mac, iPhone yoki Android uchun yuklab oling.">
+  <title>Tolk — Lotin tugmalarida ruscha yozing</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="rules.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="#" aria-label="Tolk bosh sahifasi"><img src="mark.svg" width="27" height="27" alt="">Tolk</a>
+    <nav aria-label="Sahifa bo‘limlari">
+      <a href="#sinov">Sinab ko‘rish</a>
+      <a href="#ornatish">O‘rnatish</a>
+      <a class="nav-help" href="#savollar">Savollar</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Ruscha yozing<span>lotin tugmalarida.</span></h1>
+      <div class="lead">
+        <p>Odatdagidek tering. Tolk harflarni yozish paytida kirillga o‘giradi.</p>
+        <a class="button primary" href="#ornatish">Qurilmaga o‘rnatish <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg></a>
+      </div>
+    </section>
+
+    <section class="console" id="sinov" aria-labelledby="demo-title">
+      <div class="toolbar">
+        <h2 id="demo-title"><svg class="icon" aria-hidden="true"><use href="icons.svg#translate"/></svg> Yozib ko‘ring</h2>
+        <div class="examples" role="group" aria-label="Yozilishi namoyish etiladigan iboralar">
+          <button type="button" data-example="Dobroe utro"><svg class="icon" aria-hidden="true"><use href="icons.svg#play"/></svg>Dobroe utro</button>
+          <button type="button" data-example="Do vstrechi"><svg class="icon" aria-hidden="true"><use href="icons.svg#play"/></svg>Do vstrechi</button>
+          <button type="button" data-example="Chashka chaya"><svg class="icon" aria-hidden="true"><use href="icons.svg#play"/></svg>Chashka chaya</button>
+        </div>
+      </div>
+      <div class="editors">
+        <div class="editor source">
+          <div class="editor-header">
+            <label for="latin">Lotincha</label>
+            <button type="button" class="control" id="clear"><svg class="icon" aria-hidden="true"><use href="icons.svg#x"/></svg> Tozalash</button>
+          </div>
+          <textarea id="latin" rows="2" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="2000" placeholder="Shu yerga yozing…">Dobroe utro</textarea>
+        </div>
+        <span class="conversion-arrow" aria-hidden="true"><svg class="icon"><use href="icons.svg#arrow-right"/></svg></span>
+        <div class="editor result">
+          <div class="editor-header">
+            <label for="cyrillic">Kirillcha</label>
+            <button type="button" class="control" id="copy"><svg class="icon" aria-hidden="true"><use href="icons.svg#copy"/></svg><span>Nusxalash</span></button>
+          </div>
+          <textarea id="cyrillic" rows="2" readonly lang="ru" placeholder="Natija shu yerda chiqadi">Доброе утро</textarea>
+        </div>
+      </div>
+      <div class="keyboard-tools">
+        <button type="button" class="control" id="keys-toggle" aria-expanded="true" aria-controls="keyboard">
+          <svg class="icon" aria-hidden="true"><use href="icons.svg#keyboard"/></svg> Klaviatura
+          <svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg>
+        </button>
+        <span id="copy-state" role="status">Matn brauzeringizda o‘giriladi.</span>
+      </div>
+      <div class="keyboard" id="keyboard">
+        <div class="keypad" role="group" aria-label="Lotin va kirill tugmalari"></div>
+        <div class="shortcuts" role="group" aria-label="Harf birikmalari">
+          <p>Harf birikmalari</p>
+          <div class="shortcut-keys"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="install" id="ornatish" aria-labelledby="install-title">
+      <h2 id="install-title" class="section-title">Tolk’ni o‘rnating</h2>
+      <div class="installer">
+        <div class="device-picker">
+          <p>Qurilmangizni tanlang</p>
+          <div class="devices" role="group" aria-label="Qurilmangiz">
+            <button type="button" data-device="windows" aria-pressed="true" aria-controls="install-windows"><svg class="icon" aria-hidden="true"><use href="icons.svg#windows-logo"/></svg>Windows</button>
+            <button type="button" data-device="mac" aria-pressed="false" aria-controls="install-mac"><svg class="icon" aria-hidden="true"><use href="icons.svg#apple-logo"/></svg>Mac</button>
+            <button type="button" data-device="iphone" aria-pressed="false" aria-controls="install-iphone"><svg class="icon" aria-hidden="true"><use href="icons.svg#device-mobile"/></svg>iPhone</button>
+            <button type="button" data-device="android" aria-pressed="false" aria-controls="install-android"><svg class="icon" aria-hidden="true"><use href="icons.svg#android-logo"/></svg>Android</button>
+          </div>
+        </div>
+        <div class="install-panels">
+          <article data-panel="windows" id="install-windows">
+            <header><h3>Windows uchun Tolk</h3><p>Tolk va Keyman bitta paketda · 107 MiB</p></header>
+            <ol class="steps">
+              <li><div><h4>O‘rnatuvchini yuklang</h4><a class="button primary" href="downloads/Tolk-Windows.exe" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk-Windows.exe</a></div></li>
+              <li><div><h4>Faylni ochib, o‘rnatishni tugating</h4><p>O‘rnatuvchi Keyman va Tolk klaviaturasini birga qo‘shadi.</p></div></li>
+              <li><div><h4>Tolk klaviaturasini tanlang</h4><p>Windows til menyusidan Tolk’ni tanlang. <kbd>utro</kbd> terib, <span lang="ru">утро</span> chiqishini tekshiring.</p></div></li>
+            </ol>
+            <details class="keyman-fallback">
+              <summary>Keyman avvaldan o‘rnatilganmi? <svg class="icon" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
+              <p><a href="downloads/Tolk.kmp" download>Tolk.kmp faylini yuklab oling</a> va Keyman’da oching.</p>
+            </details>
+          </article>
+          <article data-panel="mac" id="install-mac" hidden>
+            <header><h3>Mac uchun Tolk</h3><p>macOS 13 va keyingi versiyalar · Intel va Apple Silicon</p></header>
+            <ol class="steps">
+              <li><div><h4>Mac paketini yuklang</h4><a class="button primary" href="downloads/Tolk-macOS-1.6.zip" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk-macOS-1.6.zip</a></div></li>
+              <li><div><h4>Tolk Setup’ni oching</h4><p>ZIP faylni oching va <strong>Tolk’ni o‘rnatish</strong> tugmasini bosing.</p></div></li>
+              <li><div><h4>Klaviaturani yoqing</h4><p><strong>Tolk’ni yoqish</strong> tugmasini bosing. Sinov maydoniga <kbd>utro</kbd> yozib, probel bosing.</p></div></li>
+            </ol>
+          </article>
+          <article data-panel="iphone" id="install-iphone" hidden>
+            <header><h3>iPhone uchun Tolk</h3><p>Keyman ilovasi va Tolk klaviatura fayli</p></header>
+            <ol class="steps">
+              <li><div><h4>Keyman ilovasini o‘rnating</h4><a class="button secondary" href="https://keyman.com/iphone/" target="_blank" rel="noopener">App Store orqali <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></div></li>
+              <li><div><h4>Tolk faylini Keyman’da oching</h4><p>Faylni <strong>Files</strong>’ga saqlang. Keyman’da <strong>… → Settings → Install From File</strong> orqali uni tanlang.</p><a class="button primary" href="downloads/Tolk.kmp" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk.kmp</a></div></li>
+              <li><div><h4>Klaviaturani yoqing</h4><p><strong>System Keyboard Settings</strong>’da Keyman’ni yoqing. Yozayotganda globus tugmasidan Keyman’ni tanlang.</p></div></li>
+            </ol>
+          </article>
+          <article data-panel="android" id="install-android" hidden>
+            <header><h3>Android uchun Tolk</h3><p>Keyman ilovasi va Tolk klaviatura fayli</p></header>
+            <ol class="steps">
+              <li><div><h4>Keyman ilovasini o‘rnating</h4><a class="button secondary" href="https://keyman.com/android/" target="_blank" rel="noopener">Google Play orqali <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></div></li>
+              <li><div><h4>Tolk faylini Keyman’da oching</h4><p>Keyman’da <strong>Settings → Install Keyboard or Dictionary → Install from local file</strong> orqali faylni tanlang.</p><a class="button primary" href="downloads/Tolk.kmp" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk.kmp</a></div></li>
+              <li><div><h4>Klaviaturani yoqing</h4><p><strong>Enable Keyman as system-wide keyboard</strong>’ni yoqing. Yozayotganda tizim klaviatura menyusidan Keyman’ni tanlang.</p></div></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="help" id="savollar" aria-labelledby="help-title">
+      <h2 class="section-title" id="help-title">Ko‘p so‘raladigan savollar</h2>
+      <div class="questions">
+        <details>
+          <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#translate"/></svg><span>Inglizcha va ruscha yozuvni qanday almashtiraman?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
+          <div class="answer">
+            <p><strong>Telefon.</strong> Tolk ichida <kbd>ABC</kbd> lotincha, <kbd>РУ</kbd> ruscha yozishni yoqadi.</p>
+            <p><strong>Mac.</strong> Klaviatura menyusidan tilni tanlang yoki Tolk Setup’da Input Monitoring ruxsatini yoqing va o‘ng Shift’ni ikki marta bosing.</p>
+            <p><strong>Windows.</strong> Tizimning klaviatura menyusidan tilni tanlang.</p>
+          </div>
+        </details>
+        <details>
+          <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#text-aa"/></svg><span>Ё, Щ, Ы, Ь va Ъ qanday yoziladi?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
+          <div class="answer">
+            <p><kbd>yo</kbd> → ё, <kbd>shch</kbd> → щ, <kbd>y'</kbd> → ы, <kbd>'</kbd> → ь, <kbd>''</kbd> → ъ.</p>
+            <p>Telefonda <kbd>b</kbd> tugmasini bosib tursangiz, ь va ъ chiqadi.</p>
+          </div>
+        </details>
+        <details>
+          <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#wifi-slash"/></svg><span>Internet kerakmi?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
+          <div class="answer"><p>O‘rnatilgach, Tolk matnni qurilmangizda o‘giradi. Mac tizim lug‘atidan foydalanadi. Windows va telefonlarda ayrim so‘z va iboralar paketdagi qoidalar yordamida tuzatiladi.</p></div>
+        </details>
+        <details>
+          <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg><span>Instagram ichida yuklash ochilmasa nima qilaman?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
+          <div class="answer"><p>Instagram menyusidan sahifani Safari yoki Chrome’da ochib, faylni qayta yuklang. Faylni telefondagi <strong>Files</strong> yoki <strong>Downloads</strong> jildidan topasiz.</p></div>
+        </details>
+      </div>
+    </section>
+    <section class="source-code" id="ochiq-kod" aria-labelledby="source-title">
+      <div>
+        <h2 class="section-title" id="source-title">Ochiq kod</h2>
+        <p>Tolk MIT litsenziyasi ostida ochiq. GitHub’da kodni ko‘ring, muammo haqida yozing yoki loyihaga hissa qo‘shing.</p>
+      </div>
+      <a class="button secondary" href="https://github.com/oyatillonabijonov/tolk"><svg class="icon" aria-hidden="true"><use href="icons.svg#github-logo"/></svg> GitHub’da ko‘rish <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#"><img src="mark.svg" width="20" height="20" alt="">Tolk</a><span>Lotin tugmalarida ruscha yozish</span></footer>
+</body>
+</html>
