@@ -3,3 +3,9 @@
 .DS_Store
 release/
 __pycache__/
+mobile/ios/*.xcodeproj/
+mobile/ios/App/Info.plist
+mobile/ios/Keyboard/Info.plist
+mobile/android/.gradle/
+mobile/android/**/build/
+mobile/android/local.properties

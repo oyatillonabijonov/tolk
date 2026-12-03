@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application' version '8.13.1'
+}
+android {
+    namespace 'uz.silex.tolk'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'uz.silex.tolk'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    sourceSets.main.assets.srcDir('../../shared')
+}

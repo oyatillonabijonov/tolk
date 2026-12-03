@@ -288,6 +288,26 @@ nav a:hover { color: var(--ink); }
 }
 .steps h4 { color: var(--ink); font-size: 17px; padding-block: 3px; }
 .steps .button { margin-top: 7px; }
+.mobile-install {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 224px);
+  align-items: start;
+  gap: 18px;
+}
+.mobile-install img {
+  width: 100%;
+  height: auto;
+  margin-top: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.mobile-note { padding-top: 14px; }
+.mobile-note h4 { color: var(--ink); font-size: 18px; }
+.mobile-note p { margin: 6px 0 12px; color: var(--muted); font-size: 15px; }
+@media (max-width: 580px) {
+  .mobile-install { grid-template-columns: 1fr; gap: 10px; }
+  .mobile-install img { margin-top: 5px; max-width: 320px; }
+}
 strong { color: var(--ink); }
 kbd { font: inherit; padding: 1px 4px; border: 1px solid var(--border); border-radius: 4px; color: var(--ink); }
 summary { cursor: pointer; list-style: none; }

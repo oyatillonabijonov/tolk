@@ -8,10 +8,10 @@ Tolk lotin tugmalaridan ruscha yozishga yordam beradi. Masalan, `Dobroe utro` �
 | --- | --- | --- |
 | Windows | [Tolk-Windows.exe](https://github.com/oyatillonabijonov/tolk/releases/download/v1.6/Tolk-Windows.exe) | O‘rnatuvchini oching. U Keyman va Tolk’ni birga o‘rnatadi. Windows klaviatura menyusidan Tolk’ni tanlang. |
 | macOS 13 va keyingi versiyalar | [Tolk-macOS-1.6.zip](https://github.com/oyatillonabijonov/tolk/releases/download/v1.6/Tolk-macOS-1.6.zip) | Arxivni oching va **Tolk Setup** ilovasini oching. **Tolk’ni o‘rnatish** va **Tolk’ni yoqish** tugmalarini bosing. Intel va Apple Silicon uchun Xcode talab qilinmaydi. |
-| iPhone | [Tolk.kmp](https://github.com/oyatillonabijonov/tolk/releases/download/v1.6/Tolk.kmp) | Faylni **Files** ga saqlang. Keyman ilovasida **… → Settings → Install From File** orqali tanlang. Boshqa ilovalarda ishlatish uchun **System Keyboard Settings** orqali Keyman’ni yoqing. |
-| Android | [Tolk.kmp](https://github.com/oyatillonabijonov/tolk/releases/download/v1.6/Tolk.kmp) | Faylni telefonga saqlang. Keyman sozlamalaridagi **Install Keyboard or Dictionary** menyusidan mahalliy faylni tanlang. **Enable Keyman as system-wide keyboard** orqali yoqing. |
+| iPhone | [Native iOS manba kodi](mobile/ios) | iOS Simulator’da tekshirildi. iPhone o‘rnatmasi tarqatish uchun imzolanishi kerak. |
+| Android | [Android sinov APK’si](https://github.com/oyatillonabijonov/tolk/releases/download/mobile-v0.1.0/Tolk-Android-preview.apk) | APK’ni oching va Tolk’ni tizim klaviaturalari ro‘yxatida yoqing. |
 
-Telefoningizga Keyman’ni rasmiy do‘kondan o‘rnating. Batafsil ko‘rsatmalar va yuklash sahifalari shu yerda. [iPhone](https://keyman.com/iphone/) · [Android](https://keyman.com/android/) · [iOS sozlamalari](https://help.keyman.com/products/iphone-and-ipad/current-version/basic/config/) · [Android sozlamalari](https://help.keyman.com/products/android/current-version/basic/config/)
+Mobil klaviaturalarni yig‘ish uchun [mobile/README.md](mobile/README.md) dagi yo‘riqnomaga qarang.
 
 Windows va telefonlarda harflar, tanlangan so‘zlar va ayrim iboralar paket ichidagi qoidalar bilan oflayn o‘giriladi. Masalan, `ona prishol` → `она пришла`. Mac versiyasi tizimning ruscha lug‘ati va grammatik tahlilidan ham foydalanadi. O‘ng Shift’ni ikki marta bosish Mac versiyasida ishlaydi. Tolk ichida **ABC** lotincha, **РУ** ruscha yozishni yoqadi. Globus tugmasi tizimdagi boshqa klaviaturalarga o‘tkazadi.
 
@@ -104,6 +104,6 @@ Sinov o‘zining macOS matn oynasida `jenshini`, `jensky`, rod moslashuvi va bar
 
 ## Deploy the website
 
-Use a Coolify application connected through a GitHub App. Select the `main` branch, the Dockerfile build pack, and port `80`. The Docker build stages the website and links downloads to the matching GitHub Release. Attach the three release files when publishing a new version.
+Use a Coolify application connected through a GitHub App. Select the `main` branch, the Dockerfile build pack, and port `80`. The Docker build stages the website and links downloads to the matching GitHub Release. Attach the desktop downloads to the matching version release and the Android preview to the mobile preview release.
 
 Tolk source code is distributed under the [MIT license](LICENSE). Google Sans, Phosphor Icons, and the bundled Keyman installer have their own licenses.

@@ -36,13 +36,15 @@ web = {name.lower(): rules[name] for name in ("LETTERS", "DIGRAPHS", "CONSONANTS
 (TARGET / "rules.js").write_text("window.tolkRules = " + json.dumps(web, ensure_ascii=False) + ";\n", encoding="utf-8")
 page = TARGET / "index.html"
 html = page.read_text(encoding="utf-8")
-for name in ("Tolk.kmp", mac_archive, "Tolk-Windows.exe"):
+android_preview = "Tolk-Android-preview.apk"
+for name in ("Tolk.kmp", mac_archive, "Tolk-Windows.exe", android_preview):
     local_target = downloads / name
     url = None
     if name == "Tolk-Windows.exe" and options.windows_url:
         url = options.windows_url
     elif options.github_repo:
-        url = f"https://github.com/{options.github_repo}/releases/download/v{version}/{name}"
+        tag = "mobile-v0.1.0" if name == android_preview else f"v{version}"
+        url = f"https://github.com/{options.github_repo}/releases/download/{tag}/{name}"
     if url:
         html = html.replace(f'downloads/{name}" download', f'{url}"')
         local_target.unlink(missing_ok=True)

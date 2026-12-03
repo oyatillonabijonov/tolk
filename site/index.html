@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0c10">
-  <meta name="description" content="Lotin tugmalarida ruscha yozing. Tolk’ni saytda sinang va Windows, Mac, iPhone yoki Android uchun yuklab oling.">
+  <meta name="description" content="Lotin tugmalarida ruscha yozing. Tolk’ni saytda sinang yoki Mac, Windows va Android’da o‘rnating.">
   <title>Tolk — Lotin tugmalarida ruscha yozing</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="fonts.css">
@@ -106,20 +106,29 @@
             </ol>
           </article>
           <article data-panel="iphone" id="install-iphone" hidden>
-            <header><h3>iPhone uchun Tolk</h3><p>Keyman ilovasi va Tolk klaviatura fayli</p></header>
-            <ol class="steps">
-              <li><div><h4>Keyman ilovasini o‘rnating</h4><a class="button secondary" href="https://keyman.com/iphone/" target="_blank" rel="noopener">App Store orqali <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></div></li>
-              <li><div><h4>Tolk faylini Keyman’da oching</h4><p>Faylni <strong>Files</strong>’ga saqlang. Keyman’da <strong>… → Settings → Install From File</strong> orqali uni tanlang.</p><a class="button primary" href="downloads/Tolk.kmp" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk.kmp</a></div></li>
-              <li><div><h4>Klaviaturani yoqing</h4><p><strong>System Keyboard Settings</strong>’da Keyman’ni yoqing. Yozayotganda globus tugmasidan Keyman’ni tanlang.</p></div></li>
-            </ol>
+            <header><h3>iPhone uchun Tolk</h3><p>iPhone simulyatorida sinovdan o‘tgan</p></header>
+            <div class="mobile-install">
+              <div class="mobile-note">
+                <h4>Tizim klaviaturasi sifatida qo‘shiladi</h4>
+                <p>Tolk klaviaturalar ro‘yxatida chiqadi. Globus tugmasi bilan unga o‘tasiz. Klaviaturaning o‘zida lotin va kirill rejimlari hamda haptika tugmasi bor.</p>
+                <p>iPhone’ga o‘rnatish uchun imzolangan tarqatma hali tayyorlanmoqda. Hozir brauzerda yozib, natijani nusxalashingiz mumkin.</p>
+                <a class="button secondary" href="#sinov"><svg class="icon" aria-hidden="true"><use href="icons.svg#keyboard"/></svg> Brauzerda sinash</a>
+              </div>
+              <img src="tolk-iphone.webp" width="350" height="232" loading="lazy"
+                alt="iPhone simulyatorida Tolk klaviaturasining lotincha rejimi">
+            </div>
           </article>
           <article data-panel="android" id="install-android" hidden>
-            <header><h3>Android uchun Tolk</h3><p>Keyman ilovasi va Tolk klaviatura fayli</p></header>
-            <ol class="steps">
-              <li><div><h4>Keyman ilovasini o‘rnating</h4><a class="button secondary" href="https://keyman.com/android/" target="_blank" rel="noopener">Google Play orqali <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></div></li>
-              <li><div><h4>Tolk faylini Keyman’da oching</h4><p>Keyman’da <strong>Settings → Install Keyboard or Dictionary → Install from local file</strong> orqali faylni tanlang.</p><a class="button primary" href="downloads/Tolk.kmp" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Tolk.kmp</a></div></li>
-              <li><div><h4>Klaviaturani yoqing</h4><p><strong>Enable Keyman as system-wide keyboard</strong>’ni yoqing. Yozayotganda tizim klaviatura menyusidan Keyman’ni tanlang.</p></div></li>
-            </ol>
+            <header><h3>Android uchun Tolk</h3><p>Native klaviatura · Android 7.0 va keyingi versiyalar · Sinov buildi</p></header>
+            <div class="mobile-install">
+              <ol class="steps">
+                <li><div><h4>Tolk APK’ni yuklang</h4><p>Faylni oching va Android ko‘rsatmalariga amal qiling.</p><a class="button primary" href="downloads/Tolk-Android-preview.apk" download><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg> Android APK’ni yuklash</a></div></li>
+                <li><div><h4>Klaviaturani yoqing</h4><p>Tolk ilovasini oching. Birinchi tugma Android’ning klaviatura sozlamalarini ochadi. Ro‘yxatda Tolk’ni yoqing.</p></div></li>
+                <li><div><h4>Tolk’ni tanlang</h4><p>Ikkinchi tugma bilan tizim klaviaturalari menyusini oching. Tolk’ni tanlang va sinov maydoniga <kbd>utro</kbd> yozing.</p></div></li>
+              </ol>
+              <img src="tolk-android.webp" width="560" height="354" loading="lazy"
+                alt="Android emulyatorida Tolk klaviaturasi, kirillcha belgilar va haptika tugmasi">
+            </div>
           </article>
         </div>
       </div>
@@ -131,7 +140,7 @@
         <details>
           <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#translate"/></svg><span>Inglizcha va ruscha yozuvni qanday almashtiraman?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
           <div class="answer">
-            <p><strong>Telefon.</strong> Tolk ichida <kbd>ABC</kbd> lotincha, <kbd>РУ</kbd> ruscha yozishni yoqadi.</p>
+            <p><strong>Telefon.</strong> Tolk ichidagi <kbd>РУ</kbd> / <kbd>LAT</kbd> tugmasi kirill va lotin rejimini almashtiradi. Tizim klaviaturasi menyusidan odatdagi klaviaturangizga qaytishingiz mumkin.</p>
             <p><strong>Mac.</strong> Klaviatura menyusidan tilni tanlang yoki Tolk Setup’da Input Monitoring ruxsatini yoqing va o‘ng Shift’ni ikki marta bosing.</p>
             <p><strong>Windows.</strong> Tizimning klaviatura menyusidan tilni tanlang.</p>
           </div>
@@ -140,12 +149,12 @@
           <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#text-aa"/></svg><span>Ё, Щ, Ы, Ь va Ъ qanday yoziladi?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
           <div class="answer">
             <p><kbd>yo</kbd> → ё, <kbd>shch</kbd> → щ, <kbd>y'</kbd> → ы, <kbd>'</kbd> → ь, <kbd>''</kbd> → ъ.</p>
-            <p>Telefonda <kbd>b</kbd> tugmasini bosib tursangiz, ь va ъ chiqadi.</p>
+            <p>Mobil Tolk’da <kbd>'</kbd> tugmasini bir marta bosganda ь, ikki marta bosganda ъ yoziladi.</p>
           </div>
         </details>
         <details>
           <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#wifi-slash"/></svg><span>Internet kerakmi?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
-          <div class="answer"><p>O‘rnatilgach, Tolk matnni qurilmangizda o‘giradi. Mac tizim lug‘atidan foydalanadi. Windows va telefonlarda ayrim so‘z va iboralar paketdagi qoidalar yordamida tuzatiladi.</p></div>
+          <div class="answer"><p>O‘rnatilgach, Tolk matnni qurilmangizda o‘giradi. Mac tizim lug‘atidan foydalanadi. Windows va mobil klaviaturada ayrim so‘zlar paketdagi qoidalar yordamida tuzatiladi.</p></div>
         </details>
         <details>
           <summary><svg class="icon topic" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg><span>Instagram ichida yuklash ochilmasa nima qilaman?</span><svg class="icon toggle-caret" aria-hidden="true"><use href="icons.svg#caret-down"/></svg></summary>
